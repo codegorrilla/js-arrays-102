@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<title>Filter Method</title>
+		<link
+			rel="stylesheet"
+			href="./app.css" />
+	</head>
+	<body>
+		<section>
+			<h1>Product filter</h1>
+			<input
+				type="search"
+				name="search"
+				id="search" />
+			<ul id="product-list"></ul>
+		</section>
+		<script type="module">
+			import { filterProducts } from "./app.js";
+			document.getElementById("search").onchange = filterProducts;
+		</script>
+	</body>
+</html>
